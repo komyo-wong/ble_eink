@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+local.properties
+/.idea/
+.DS_Store
+/build
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Signing secrets — never commit private keys or passwords
+# 签名私钥与密码禁止提交
+keystore/*.jks
+keystore/*.keystore
+keystore/keystore.properties
+
+# Optional: keep APKs out of git (prefer GitHub Releases)
+# 可选：APK 体积大，建议用 GitHub Releases 发布
+# release/*.apk
+# *.apk

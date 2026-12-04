@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GeoTag墨水屏</string>
+    <string name="title_main">GeoTag 墨水屏 (QYEG0270)</string>
+    <string name="status_disconnected">未连接</string>
+    <string name="btn_scan">扫描 GeoTag</string>
+    <string name="btn_stop_scan">停止</string>
+    <string name="hint_search">模糊搜索名称 / MAC</string>
+    <string name="filter_hint_default">点击列表项连接（支持模糊匹配，如 za25）</string>
+    <string name="filter_hint_all">共 %1$d 台，点击连接（可输入模糊关键词）</string>
+    <string name="filter_hint_matched">匹配 %1$d / %2$d（关键词: %3$s）</string>
+    <string name="hint_pin">解锁密码（6位）</string>
+    <string name="btn_unlock">解锁</string>
+    <string name="label_brush">画笔颜色</string>
+    <string name="color_black">黑</string>
+    <string name="color_white">白</string>
+    <string name="color_red">红</string>
+    <string name="btn_fill">整屏填充</string>
+    <string name="btn_bars">三色竖条</string>
+    <string name="btn_clear">清空</string>
+    <string name="btn_pick_image">上传图片</string>
+    <string name="btn_template">模板</string>
+    <string name="btn_upload">传屏到设备</string>
+    <string name="btn_disconnect">断开连接</string>
+    <string name="btn_language">中/EN</string>
+    <string name="cancel">取消</string>
+    <string name="ok_apply">应用到画布</string>
+
+    <string name="toast_need_bt_permission">需要蓝牙权限才能扫描</string>
+    <string name="toast_enable_bt">请打开蓝牙</string>
+    <string name="toast_no_ble">本机不支持 BLE</string>
+    <string name="toast_no_adapter">无蓝牙适配器</string>
+    <string name="toast_cleared">已清空</string>
+    <string name="toast_image_done">图片已处理</string>
+    <string name="toast_image_fail">导入失败</string>
+    <string name="toast_template_done">模板已应用</string>
+    <string name="toast_template_fail">模板失败</string>
+    <string name="toast_not_connected">未连接</string>
+    <string name="toast_unlock_ok">解锁成功</string>
+    <string name="toast_unlock_fail">解锁失败</string>
+    <string name="toast_need_unlock">请先解锁</string>
+    <string name="toast_upload_ok">传屏完成</string>
+    <string name="toast_upload_fail">传屏失败</string>
+    <string name="toast_lang_switched">已切换语言</string>
+
+    <string name="status_scanning">正在扫描 GeoTag…</string>
+    <string name="status_scanning_found">扫描中… 找到 %1$d 台 GeoTag</string>
+    <string name="status_scan_stopped">扫描已停止，共 %1$d 台</string>
+    <string name="status_scan_done">扫描结束，共 %1$d 台（可搜索后点选）</string>
+    <string name="status_connecting">连接 %1$s…</string>
+    <string name="status_connected_discover">已连接，正在发现服务…</string>
+    <string name="status_connected_ready">已连接，请先解锁再传屏</string>
+    <string name="status_disconnected_reason">已断开: %1$s</string>
+    <string name="status_link_down">已断开</string>
+    <string name="status_unlocked">已解锁，可传屏</string>
+    <string name="status_unlock_fail">解锁失败: %1$s</string>
+    <string name="status_upload_ok">传屏完成</string>
+    <string name="status_upload_fail">传屏失败: %1$s</string>
+
+    <string name="dialog_scale_title">图片适配方式</string>
+    <string name="scale_cover">铺满（等比裁切，无白边）</string>
+    <string name="scale_stretch">拉伸（拉满全屏，可能变形）</string>
+    <string name="scale_label_cover">铺满</string>
+    <string name="scale_label_stretch">拉伸</string>
+    <string name="dialog_template_title">选择模板</string>
+    <string name="dialog_edit_template">编辑「%1$s」</string>
+
+    <string name="log_connect">连接 %1$s</string>
+    <string name="log_services_ready">服务就绪</string>
+    <string name="log_import_image">导入图片（%1$s）…</string>
+    <string name="log_image_done">图片已%1$s并转为黑白红</string>
+    <string name="log_image_fail">导入失败: %1$s</string>
+    <string name="log_decode_fail">无法解码图片</string>
+    <string name="log_render_template">渲染模板: %1$s</string>
+    <string name="log_template_done">模板已应用，可继续手绘或传屏</string>
+    <string name="log_template_fail">模板失败: %1$s</string>
+    <string name="log_unlock">解锁…</string>
+    <string name="log_upload_start">开始传屏 %1$dB</string>
+    <string name="log_err">ERR %1$s</string>
+    <string name="log_mtu">MTU=%1$d chunk=%2$d</string>
+
+    <string name="tpl_desk">工位牌</string>
+    <string name="tpl_meeting">会议室</string>
+    <string name="tpl_price">价签</string>
+    <string name="tpl_notice">提示牌</string>
+    <string name="tpl_title">大标题</string>
+    <string name="tpl_welcome">欢迎牌</string>
+
+    <string name="field_name">姓名</string>
+    <string name="field_title">职位</string>
+    <string name="field_dept">部门</string>
+    <string name="field_room">会议室</string>
+    <string name="field_status">状态</string>
+    <string name="field_time">时段</string>
+    <string name="field_product">品名</string>
+    <string name="field_price">价格</string>
+    <string name="field_unit">单位</string>
+    <string name="field_notice_title">标题</string>
+    <string name="field_body">正文</string>
+    <string name="field_main_title">主标题</string>
+    <string name="field_sub">副标题</string>
+    <string name="field_hello">欢迎语</string>
+    <string name="field_guest">对象</string>
+    <string name="field_note">备注</string>
+</resources>

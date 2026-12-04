@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GeoTag E-ink</string>
+    <string name="title_main">GeoTag E-ink (QYEG0270)</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="btn_scan">Scan GeoTag</string>
+    <string name="btn_stop_scan">Stop</string>
+    <string name="hint_search">Fuzzy search name / MAC</string>
+    <string name="filter_hint_default">Tap a device to connect (fuzzy match, e.g. za25)</string>
+    <string name="filter_hint_all">%1$d device(s). Tap to connect (optional keyword)</string>
+    <string name="filter_hint_matched">Matched %1$d / %2$d (keyword: %3$s)</string>
+    <string name="hint_pin">Unlock PIN (6 digits)</string>
+    <string name="btn_unlock">Unlock</string>
+    <string name="label_brush">Brush color</string>
+    <string name="color_black">Black</string>
+    <string name="color_white">White</string>
+    <string name="color_red">Red</string>
+    <string name="btn_fill">Fill screen</string>
+    <string name="btn_bars">3-color bars</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_pick_image">Import image</string>
+    <string name="btn_template">Templates</string>
+    <string name="btn_upload">Upload to device</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_language">中/EN</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok_apply">Apply to canvas</string>
+
+    <string name="toast_need_bt_permission">Bluetooth permission required</string>
+    <string name="toast_enable_bt">Please enable Bluetooth</string>
+    <string name="toast_no_ble">BLE not supported</string>
+    <string name="toast_no_adapter">No Bluetooth adapter</string>
+    <string name="toast_cleared">Canvas cleared</string>
+    <string name="toast_image_done">Image processed</string>
+    <string name="toast_image_fail">Import failed</string>
+    <string name="toast_template_done">Template applied</string>
+    <string name="toast_template_fail">Template failed</string>
+    <string name="toast_not_connected">Not connected</string>
+    <string name="toast_unlock_ok">Unlocked</string>
+    <string name="toast_unlock_fail">Unlock failed</string>
+    <string name="toast_need_unlock">Unlock first</string>
+    <string name="toast_upload_ok">Upload complete</string>
+    <string name="toast_upload_fail">Upload failed</string>
+    <string name="toast_lang_switched">Language switched</string>
+
+    <string name="status_scanning">Scanning GeoTag…</string>
+    <string name="status_scanning_found">Scanning… found %1$d GeoTag device(s)</string>
+    <string name="status_scan_stopped">Scan stopped, %1$d device(s)</string>
+    <string name="status_scan_done">Scan done, %1$d device(s) (search then tap)</string>
+    <string name="status_connecting">Connecting %1$s…</string>
+    <string name="status_connected_discover">Connected, discovering services…</string>
+    <string name="status_connected_ready">Connected. Unlock before upload</string>
+    <string name="status_disconnected_reason">Disconnected: %1$s</string>
+    <string name="status_link_down">Disconnected</string>
+    <string name="status_unlocked">Unlocked. Ready to upload</string>
+    <string name="status_unlock_fail">Unlock failed: %1$s</string>
+    <string name="status_upload_ok">Upload complete</string>
+    <string name="status_upload_fail">Upload failed: %1$s</string>
+
+    <string name="dialog_scale_title">Image fit mode</string>
+    <string name="scale_cover">Cover (scale + crop, no borders)</string>
+    <string name="scale_stretch">Stretch (fill screen, may distort)</string>
+    <string name="scale_label_cover">cover</string>
+    <string name="scale_label_stretch">stretch</string>
+    <string name="dialog_template_title">Choose template</string>
+    <string name="dialog_edit_template">Edit \"%1$s\"</string>
+
+    <string name="log_connect">Connect %1$s</string>
+    <string name="log_services_ready">Services ready</string>
+    <string name="log_import_image">Importing image (%1$s)…</string>
+    <string name="log_image_done">Image %1$s and converted to BWR</string>
+    <string name="log_image_fail">Import failed: %1$s</string>
+    <string name="log_decode_fail">Cannot decode image</string>
+    <string name="log_render_template">Render template: %1$s</string>
+    <string name="log_template_done">Template applied. Draw or upload</string>
+    <string name="log_template_fail">Template failed: %1$s</string>
+    <string name="log_unlock">Unlocking…</string>
+    <string name="log_upload_start">Uploading %1$dB</string>
+    <string name="log_err">ERR %1$s</string>
+    <string name="log_mtu">MTU=%1$d chunk=%2$d</string>
+
+    <string name="tpl_desk">Desk plate</string>
+    <string name="tpl_meeting">Meeting room</string>
+    <string name="tpl_price">Price tag</string>
+    <string name="tpl_notice">Notice</string>
+    <string name="tpl_title">Big title</string>
+    <string name="tpl_welcome">Welcome</string>
+
+    <string name="field_name">Name</string>
+    <string name="field_title">Title</string>
+    <string name="field_dept">Department</string>
+    <string name="field_room">Room</string>
+    <string name="field_status">Status</string>
+    <string name="field_time">Time</string>
+    <string name="field_product">Product</string>
+    <string name="field_price">Price</string>
+    <string name="field_unit">Unit</string>
+    <string name="field_notice_title">Title</string>
+    <string name="field_body">Body</string>
+    <string name="field_main_title">Main title</string>
+    <string name="field_sub">Subtitle</string>
+    <string name="field_hello">Greeting</string>
+    <string name="field_guest">Guest</string>
+    <string name="field_note">Note</string>
+</resources>
